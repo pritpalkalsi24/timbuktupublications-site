@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>[hidden]{display:none!important}</style>
 <title>Timbuktu Publications</title>
-<meta name="claude:search" content="Website for Timbuktu Publications, an independent book publisher in New Delhi, India, launching its first title Used Abused Misused, a book on Bhagat Singh. Readers can buy the book; authors can learn about publishing services, the process and register interest; FAQ and contact form. Bold editorial design on light grey with huge black type, red accents and the book cover, like a publisher or literary imprint homepage.">
+<meta name="claude:search" content="Website for Timbuktu Publications, an independent book publisher in New Delhi, India, launching its first title Used Abused Misused, a book on Bhagat Singh. Readers can pre-book the book from 15 January 2027; authors can learn about publishing services, the process and register interest; FAQ and contact form. Bold editorial design on light grey with huge black type, red accents and the book cover, like a publisher or literary imprint homepage.">
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Timbuktu Publications is an independent publishing house from New Delhi. Now publishing Used Abused Misused: Bhagat Singh and the Politics of a Borrowed Legacy, by Pritpal Kalsi. ₹750.">
+<meta name="description" content="Timbuktu Publications is an independent publishing house from New Delhi. Pre-booking opens 15 January 2027 for Used Abused Misused: Bhagat Singh and the Politics of a Borrowed Legacy, by Pritpal Kalsi. ₹750.">
 <meta property="og:title" content="Timbuktu Publications — Independent publishing from New Delhi">
-<meta property="og:description" content="Now publishing: Used Abused Misused — Bhagat Singh and the Politics of a Borrowed Legacy.">
+<meta property="og:description" content="Pre-booking opens 15 January 2027: Used Abused Misused — Bhagat Singh and the Politics of a Borrowed Legacy.">
 <meta property="og:image" content="images/used-abused-misused-cover.jpg">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#ecedef">
@@ -339,15 +339,15 @@ footer{padding-top:clamp(56px,7vw,96px)}
       <div>
         <p class="eyebrow">Independent publishing · New Delhi</p>
         <h1>Books that<br>say what<br><span class="it">others</span> <span class="red">won't.</span></h1>
-        <p class="lede">Timbuktu Publications is a new Indian publishing house for honest, unsparing writing — non-fiction, history, satire and ideas that start conversations. Our first title is out now.</p>
+        <p class="lede">Timbuktu Publications is a new Indian publishing house for honest, unsparing writing — non-fiction, history, satire and ideas that start conversations. Our first title, Used Abused Misused, opens for pre-booking on 15 January 2027.</p>
         <div class="hcta">
-          <a class="btn red buy" href="#">Buy Used Abused Misused — ₹750 <span class="ar">→</span></a>
+          <a class="btn red buy" href="#">Pre-book from 15 January — ₹750 <span class="ar">→</span></a>
         </div>
       </div>
       <div class="fig">
         <a href="#book"><img class="cov" src="images/used-abused-misused-cover.jpg" alt="Cover of Used Abused Misused: Bhagat Singh and the Politics of a Borrowed Legacy, by Pritpal Kalsi" width="900" height="1350"></a>
-        <div class="stamp" aria-hidden="true"><span>Out<br>now<b>₹750</b></span></div>
-        <p class="cap"><span>Used Abused Misused</span><span>First edition</span></p>
+        <div class="stamp" aria-hidden="true"><span>Pre-book<br>15 Jan<b>₹750</b></span></div>
+        <p class="cap"><span>Used Abused Misused</span><span>Pre-booking from 15 Jan 2027</span></p>
       </div>
     </div>
     <div class="stats rv">
@@ -372,11 +372,11 @@ footer{padding-top:clamp(56px,7vw,96px)}
       <img src="images/used-abused-misused-cover.jpg" alt="Front cover of Used Abused Misused" width="900" height="1350" loading="lazy">
       <div class="bbuy">
         <p class="price">₹750<small>Inclusive of all taxes</small></p>
-        <a class="btn red buy" href="#">Buy the book <span class="ar">→</span></a>
+        <a class="btn red buy" href="#">Pre-book from 15 Jan <span class="ar">→</span></a>
       </div>
     </div>
     <div class="rv">
-      <p class="eyebrow">Now publishing</p>
+      <p class="eyebrow">Pre-booking opens 15 January 2027</p>
       <h2 class="btitle">Used<br>Abused<br><span class="red">Misused</span></h2>
       <p class="bsub it">Bhagat Singh and the Politics of a Borrowed Legacy</p>
       <p class="bby">Pritpal Kalsi</p>
@@ -433,7 +433,7 @@ footer{padding-top:clamp(56px,7vw,96px)}
     </div>
     <div class="cat rv">
       <a class="card" href="#book">
-        <div class="im"><span class="tag">Out now</span><img src="images/used-abused-misused-cover.jpg" alt="Used Abused Misused cover" loading="lazy"></div>
+        <div class="im"><span class="tag">Pre-book 15 Jan</span><img src="images/used-abused-misused-cover.jpg" alt="Used Abused Misused cover" loading="lazy"></div>
         <h3>Used Abused Misused</h3>
         <p>Bhagat Singh and the Politics of a Borrowed Legacy</p>
         <div class="meta"><span>Pritpal Kalsi</span><span>₹750</span></div>
@@ -650,7 +650,7 @@ footer{padding-top:clamp(56px,7vw,96px)}
 
   document.body.classList.remove('nojs');
 
-  document.querySelectorAll('.buy').forEach(a => a.href = BUY_URL);
+  document.querySelectorAll('.buy').forEach(a => a.href = BUY_URL === '#' ? '#contact' : BUY_URL);
 
   // marquee
   const r1 = ['New ideas','Fiction','Non-fiction','New stories','History','Satire','Memoir','Bold narratives'];
@@ -667,7 +667,8 @@ footer{padding-top:clamp(56px,7vw,96px)}
   // FAQ
   const FAQ = {
     readers: [
-      ['How do I buy the book?', 'Click any "Buy" button on this page. You will be taken to our secure Razorpay checkout, where you enter your delivery address and pay.'],
+      ['How do I pre-book the book?', 'Pre-booking opens on 15 January 2027. From that day, click any "Pre-book" button on this page to go to our secure Razorpay checkout, where you enter your delivery address and pay. Until then, write to orders@timbuktupublications.com and we will let you know the moment pre-booking opens.'],
+      ['When will my pre-booked copy arrive?', 'Pre-booked copies are dispatched as soon as the book is released. We will email you the dispatch date and your tracking details.'],
       ['Which payment methods do you accept?', 'Payments are handled by Razorpay, which supports UPI, debit and credit cards, net banking and popular wallets.'],
       ['Where do you deliver?', 'We currently deliver within India. For orders from outside India, write to us and we will let you know the options.'],
       ['How long will delivery take?', 'Delivery times depend on your location. You will receive order and shipping updates by email once your order is placed. See our Shipping policy for details.'],
