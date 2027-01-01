@@ -105,8 +105,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 /* marquee */
 .mq{border-block:1px solid var(--line);overflow:hidden;padding-block:20px;display:grid;gap:12px;background:var(--paper)}
-.row{display:flex;width:max-content;animation:run 46s linear infinite}
-.row.rev{animation-direction:reverse;animation-duration:52s}
+.row{display:flex;width:max-content;animation:run 150s linear infinite}
+.row.rev{animation-direction:reverse;animation-duration:120s}
 .row ul{display:flex;margin:0;padding:0;list-style:none}
 .row li{display:flex;align-items:center;gap:28px;padding-right:28px;font:800 clamp(26px,3.6vw,46px)/1.1 var(--sans);letter-spacing:-.04em;white-space:nowrap}
 .row.rev li{font:italic 400 clamp(26px,3.6vw,46px)/1.1 var(--serif);letter-spacing:-.02em;color:var(--mute)}
@@ -661,11 +661,11 @@ footer{padding-top:clamp(56px,7vw,96px)}
   document.querySelectorAll('.buy').forEach(a => a.href = BUY_URL === '#' ? '#contact' : BUY_URL);
 
   // marquee
-  const r1 = ['New ideas','Fiction','Non-fiction','New stories','History','Satire','Memoir','Bold narratives'];
-  const r2 = ['Editing','Cover design','Print & eBook','Marketing','Distribution','Author growth'];
+  const r1 = ['Action','Adventure','Art & Entertainment','Biography','Drama','Fantasy','Fiction & Non-fiction','Food','Historical','Horror','Language','Cinema','Filmmaking','Science Fiction','Philosophy','Religion & Spirituality','Romance','Sports','Mystery & Thriller','Self-help','Poetry & Drama','Graphic Novels & Comics','Coffee Table'];
+  const r2 = ['Editing','Cover Design','Copywriting','Content Writing','Editorial','Design & Creative','Print & eBook','Marketing','Sales & Distribution','Publicity & Promotion','Social Media & Digital Marketing','Digital & Audio'];
   const ul = a => `<ul>${a.map(w => `<li>${w}</li>`).join('')}</ul>`;
   document.getElementById('r1').innerHTML = ul(r1) + ul(r1);
-  document.getElementById('r2').innerHTML = ul(r2) + ul(r2) + ul(r2);
+  document.getElementById('r2').innerHTML = ul(r2) + ul(r2);
 
   // menu
   const hdr = document.getElementById('hdr'), menu = document.getElementById('menu');
