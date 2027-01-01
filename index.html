@@ -85,6 +85,11 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hero h1 .it{font-weight:400;letter-spacing:-.03em}
 .hero .lede{margin-top:30px;max-width:40ch}
 .hcta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.offer{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:18px;font:600 14px var(--body);color:var(--mute)}
+.dark .was{color:var(--darkmute)}
+.stamp s{font-size:12px;opacity:.85;text-decoration-thickness:1.5px}
+.offer span::before{content:"✓";color:var(--red);margin-right:7px;font-weight:800}
+.was{font-size:.55em;color:var(--mute);text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px;margin-right:10px;font-weight:700}
 .fig{position:relative}
 .fig .cov{width:100%;max-width:400px;margin-left:auto;aspect-ratio:2/3;object-fit:cover;box-shadow:0 1px 0 rgba(0,0,0,.08),24px 34px 60px -18px rgba(0,0,0,.45)}
 .cap{display:flex;justify-content:space-between;gap:12px;margin:18px 0 0 auto;max-width:400px;font:500 13px var(--body);color:var(--mute)}
@@ -341,12 +346,13 @@ footer{padding-top:clamp(56px,7vw,96px)}
         <h1>Books that<br>say what<br><span class="it">others</span> <span class="red">won't.</span></h1>
         <p class="lede">Timbuktu Publications is a new Indian publishing house for honest, unsparing writing — non-fiction, history, satire and ideas that start conversations. Our first title, Used Abused Misused, opens for pre-booking on 15 January 2027.</p>
         <div class="hcta">
-          <a class="btn red buy" href="#">Pre-book from 15 January — ₹750 <span class="ar">→</span></a>
+          <a class="btn red buy" href="#">Pre-book from 15 January — ₹650 <span class="ar">→</span></a>
         </div>
+        <p class="offer"><span>Signed first edition</span><span>Free shipping</span><span>15–31 January 2027</span><span>First 500 copies</span></p>
       </div>
       <div class="fig">
         <a href="#book"><img class="cov" src="images/used-abused-misused-cover.jpg" alt="Cover of Used Abused Misused: Bhagat Singh and the Politics of a Borrowed Legacy, by Pritpal Kalsi" width="900" height="1350"></a>
-        <div class="stamp" aria-hidden="true"><span>Pre-book<br>15 Jan<b>₹750</b></span></div>
+        <div class="stamp" aria-hidden="true"><span>Pre-book<br><s>₹750</s><b>₹650</b></span></div>
         <p class="cap"><span>Used Abused Misused</span><span>Pre-booking from 15 Jan 2027</span></p>
       </div>
     </div>
@@ -371,7 +377,7 @@ footer{padding-top:clamp(56px,7vw,96px)}
     <div class="bcov rv">
       <img src="images/used-abused-misused-cover.jpg" alt="Front cover of Used Abused Misused" width="900" height="1350" loading="lazy">
       <div class="bbuy">
-        <p class="price">₹750<small>Inclusive of all taxes</small></p>
+        <p class="price"><span class="was">₹750</span>₹650<small>Pre-booking price, 15–31 Jan 2027 · Signed copy · Free shipping</small></p>
         <a class="btn red buy" href="#">Pre-book from 15 Jan <span class="ar">→</span></a>
       </div>
     </div>
@@ -397,7 +403,7 @@ footer{padding-top:clamp(56px,7vw,96px)}
         <div><dt>Publisher</dt><dd>Timbuktu Publications</dd></div>
         <div><dt>Edition</dt><dd>First edition</dd></div>
         <div><dt>Genre</dt><dd>Non-fiction · History</dd></div>
-        <div><dt>Price</dt><dd>₹750</dd></div>
+        <div><dt>Price</dt><dd>₹650 pre-booking · ₹750 after</dd></div>
       </dl>
     </div>
   </div>
@@ -436,7 +442,7 @@ footer{padding-top:clamp(56px,7vw,96px)}
         <div class="im"><span class="tag">Pre-book 15 Jan</span><img src="images/used-abused-misused-cover.jpg" alt="Used Abused Misused cover" loading="lazy"></div>
         <h3>Used Abused Misused</h3>
         <p>Bhagat Singh and the Politics of a Borrowed Legacy</p>
-        <div class="meta"><span>Pritpal Kalsi</span><span>₹750</span></div>
+        <div class="meta"><span>Pritpal Kalsi</span><span>₹650 pre-book</span></div>
       </a>
       <div class="card"><div class="im"><div class="ph">Next title<br>announced soon</div></div><h3>Coming next</h3><p>Follow us on Instagram to hear first.</p></div>
       <div class="card"><div class="im"><div class="ph">Could this be<br>your book?</div></div><h3>Your book here</h3><p><a href="#authors">Publish with Timbuktu →</a></p></div>
@@ -667,7 +673,8 @@ footer{padding-top:clamp(56px,7vw,96px)}
   // FAQ
   const FAQ = {
     readers: [
-      ['How do I pre-book the book?', 'Pre-booking opens on 15 January 2027. From that day, click any "Pre-book" button on this page to go to our secure Razorpay checkout, where you enter your delivery address and pay. Until then, write to orders@timbuktupublications.com and we will let you know the moment pre-booking opens.'],
+      ['What do I get if I pre-book?', 'Pre-book between 15 and 31 January 2027 and you pay ₹650 instead of ₹750, your copy is signed by the author, and shipping is free. The offer is limited to the first 500 copies, and discount codes cannot be combined with the pre-booking price.'],
+      ['How do I pre-book the book?', 'Pre-booking runs from 15 to 31 January 2027. During that time, click any "Pre-book" button on this page to go to our secure Razorpay checkout, where you enter your delivery address and pay. Until then, write to orders@timbuktupublications.com and we will let you know the moment pre-booking opens.'],
       ['When will my pre-booked copy arrive?', 'Pre-booked copies are dispatched as soon as the book is released. We will email you the dispatch date and your tracking details.'],
       ['Which payment methods do you accept?', 'Payments are handled by Razorpay, which supports UPI, debit and credit cards, net banking and popular wallets.'],
       ['Where do you deliver?', 'We currently deliver within India. For orders from outside India, write to us and we will let you know the options.'],
