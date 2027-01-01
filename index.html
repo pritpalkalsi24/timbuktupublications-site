@@ -661,7 +661,7 @@ footer{padding-top:clamp(56px,7vw,96px)}
   document.querySelectorAll('.buy').forEach(a => a.href = BUY_URL === '#' ? '#contact' : BUY_URL);
 
   // marquee
-  const r1 = ['Action','Adventure','Art & Entertainment','Biography','Drama','Fantasy','Fiction & Non-fiction','Food','Historical','Horror','Language','Cinema','Filmmaking','Science Fiction','Philosophy','Religion & Spirituality','Romance','Sports','Mystery & Thriller','Self-help','Poetry & Drama','Graphic Novels & Comics','Coffee Table'];
+  const r1 = ['Action','Adventure','Art & Entertainment','Biography','Fantasy','Fiction & Non-fiction','Food','Historical','Horror','Language','Cinema','Filmmaking','Science Fiction','Philosophy','Religion & Spirituality','Romance','Sports','Mystery & Thriller','Self-help','Poetry & Drama','Graphic Novels & Comics','Coffee Table'];
   const r2 = ['Editing','Cover Design','Copywriting','Content Writing','Editorial','Design & Creative','Print & eBook','Marketing','Sales & Distribution','Publicity & Promotion','Social Media & Digital Marketing','Digital & Audio'];
   const ul = a => `<ul>${a.map(w => `<li>${w}</li>`).join('')}</ul>`;
   document.getElementById('r1').innerHTML = ul(r1) + ul(r1);
