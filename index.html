@@ -71,7 +71,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .menu span{transform:translateY(-3px)}
 .open .menu span{transform:rotate(45deg)}.open .menu span::before{transform:translateY(-6px) rotate(-90deg)}
 .drawer{display:none}
-@media(max-width:960px){.nav,.pill{display:none}.menu{display:grid;margin-left:12px}.hd .btn{margin-left:auto}
+@media(max-width:960px){.nav{display:none}.menu{display:grid;margin-left:12px}.hd .btn{margin-left:auto}
 .drawer{display:block;position:fixed;inset:0;top:calc(70px + env(safe-area-inset-top,0px));background:var(--bg);z-index:39;padding:28px max(5vw,16px);transform:translateY(-110%);transition:transform .45s cubic-bezier(.7,0,.2,1);visibility:hidden}
 .open .drawer{transform:none;visibility:visible}
 .drawer a{display:block;text-decoration:none;font:800 clamp(34px,9vw,52px)/1.2 var(--sans);letter-spacing:-.04em;padding:6px 0;border-bottom:1px solid var(--line)}
@@ -322,8 +322,7 @@ footer{padding-top:clamp(56px,7vw,96px)}
     <nav class="nav" aria-label="Main">
       <a href="#book">The book</a><a href="#books">Our books</a><a href="#authors">For authors</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
     </nav>
-    <span class="pill"><i></i>Author enquiries open</span>
-    <a class="btn red buy" href="#">Buy now <span class="ar">→</span></a>
+    <a class="btn red pub" href="#authors">Publish with us <span class="ar">→</span></a>
     <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false"><span></span></button>
   </div>
   <div class="drawer" id="drawer">
