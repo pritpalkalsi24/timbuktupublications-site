@@ -105,11 +105,11 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 /* marquee */
 .mq{border-block:1px solid var(--line);overflow:hidden;padding-block:20px;display:grid;gap:12px;background:var(--paper)}
-.row{display:flex;width:max-content;animation:run 150s linear infinite}
-.row.rev{animation-direction:reverse;animation-duration:120s}
+.row{display:flex;width:max-content;animation:run 165s linear infinite}
+.row.rev{animation-direction:reverse;animation-duration:125s}
 .row ul{display:flex;margin:0;padding:0;list-style:none}
-.row li{display:flex;align-items:center;gap:28px;padding-right:28px;font:800 clamp(26px,3.6vw,46px)/1.1 var(--sans);letter-spacing:-.04em;white-space:nowrap}
-.row.rev li{font:italic 400 clamp(26px,3.6vw,46px)/1.1 var(--serif);letter-spacing:-.02em;color:var(--mute)}
+.row li{display:flex;align-items:center;gap:22px;padding-right:22px;font:800 clamp(20px,2.7vw,34px)/1.1 var(--sans);letter-spacing:-.04em;white-space:nowrap}
+.row.rev li{font:italic 400 clamp(20px,2.7vw,34px)/1.1 var(--serif);letter-spacing:-.02em;color:var(--mute)}
 .row li::after{content:"✱";color:var(--red);font:800 .6em var(--sans)}
 @keyframes run{to{transform:translateX(-50%)}}
 
